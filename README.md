@@ -96,15 +96,15 @@ Base URL: `/api/v1/theatre-bookings`
 - The frontend is served by Spring Boot from `src/main/resources/static/index.html`. Styling is in `static/css/style.css` and behavior/navigation/API calls are in `static/js/app.js`. The interface has separate Home, New Booking, Bookings and Reports screens with Back to Home navigation.
 - If port 8080 is already in use, change `server.port` in `application.properties`.
 
-https://github.com/Hamsa-111/Theatre-Ticket-Booking-Management-System/blob/master/1.png
+https://github.com/Theatre-Ticket-Booking-Management-System/blob/master/1.png
 <img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/73b2feea-2b68-4cf9-8beb-5b3c6a1d4055" />
 
-https://github.com/Hamsa-111/Theatre-Ticket-Booking-Management-System/blob/master/2.png
+https://github.com/Theatre-Ticket-Booking-Management-System/blob/master/2.png
 <img width="1920" height="1080" alt="2" src="https://github.com/user-attachments/assets/9e06a870-dfde-4a3b-8718-85a58ef9686e" />
 
-https://github.com/Hamsa-111/Theatre-Ticket-Booking-Management-System/blob/master/3.png
+https://github.com/Theatre-Ticket-Booking-Management-System/blob/master/3.png
 <img width="1920" height="1080" alt="3" src="https://github.com/user-attachments/assets/dcfeb16d-9f61-4882-b446-7d0274005b18" />
 
-https://github.com/Hamsa-111/Theatre-Ticket-Booking-Management-System/blob/master/4.png
+https://github.com/Theatre-Ticket-Booking-Management-System/blob/master/4.png
 <img width="1920" height="1080" alt="4" src="https://github.com/user-attachments/assets/ae185697-d8a0-4246-967b-20bdd20612ef" />
 
